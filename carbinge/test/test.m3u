@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:120 tvg-id="test.1" tvg-name="Test Channel 1" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-1.png" group-title="Test Group 1",Test Channel 1
+https://whizbangapps.dev/carbinge/test/hls/master.m3u8
+#EXTINF:120 tvg-id="test.2" tvg-name="Test Channel 2" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-1.png" group-title="Test Group 1",Test Channel 2
+https://whizbangapps.dev/carbinge/test/carbinge-test-1080p-hevc.mp4
+#EXTINF:120 tvg-id="test.3" tvg-name="Test Channel 3" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-1.png" group-title="Test Group 1",Test Channel 3
+https://whizbangapps.dev/carbinge/test/hls/720p/prog.m3u8
+#EXTINF:120 tvg-id="test.4" tvg-name="Test Channel 4" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-2.png" group-title="Test Group 2",Test Channel 4
+https://whizbangapps.dev/carbinge/test/hls/master.m3u8
+#EXTINF:120 tvg-id="test.5" tvg-name="Test Channel 5" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-2.png" group-title="Test Group 2",Test Channel 5
+https://whizbangapps.dev/carbinge/test/carbinge-test-1080p-hevc.mp4
+#EXTINF:120 tvg-id="test.6" tvg-name="Test Channel 6" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-2.png" group-title="Test Group 2",Test Channel 6
+https://whizbangapps.dev/carbinge/test/hls/480p/prog.m3u8
+#EXTINF:120 tvg-id="test.7" tvg-name="Test Channel 7" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-3.png" group-title="Test Group 3",Test Channel 7
+https://whizbangapps.dev/carbinge/test/hls/master.m3u8
+#EXTINF:-1 tvg-id="test.8" tvg-name="Test Channel 8 (unsupported format)" tvg-logo="https://whizbangapps.dev/carbinge/test/logo-3.png" group-title="Test Group 3",Test Channel 8 (unsupported format)
+https://whizbangapps.dev/carbinge/test/unsupported-example.ts
